@@ -5,7 +5,7 @@ jobs:
   build:
     runs-on: ubuntu-26.04
     steps:
-      - uses: cliffano/release-action@v2.0.0
+      - uses: cliffano/release-action@3b54fd19765f2cbb3d25ea656bc7b6c1996d1d46  # v2.0.0
         with:
           release_type: minor
           github_token: ${{ secrets.SHINEOPENSOURCE_GITHUB_TOKEN }}
