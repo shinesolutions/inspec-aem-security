@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# Copyright 2018-2021 Shine Solutions Group
+# Copyright 2018-2026 Shine Solutions Group
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -14,12 +14,13 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-require_relative './helper'
+require_relative 'helper'
 
 # Httpd class contains security checks relevant to an Apache httpd instance
 # used by AEM Author Dispatcher and AEM Publish Dispatcher
 class Httpd < Inspec.resource(1)
   include Capybara::DSL
+
   name 'httpd'
 
   desc "
@@ -27,6 +28,7 @@ class Httpd < Inspec.resource(1)
   "
 
   def initialize(component)
+    super()
     @conf = read_config(component)
 
     @params = {}

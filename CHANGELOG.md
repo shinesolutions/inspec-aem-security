@@ -1,11 +1,28 @@
 # Changelog
-
 All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Unreleased
+
+## 2.0.1 - 2026-10-30
+
+## 2.0.0 - 2026-10-12
+### Added
+- Add yamllint and jsonlint to lint target
+
+### Changed
+- Increase min Ruby support to 4.0
+- Simplify GitHub Actions release workflows to not use custom action
+- Upgrade various Gems to newer versions
+- Replace inspec Gem with Cinc version
+- Update RuboCop configuration for Gemfile linting
+- Upgrade ruby_aem to 4.0.2
+
+### Fixed
+- Fix release workflows to use SHINEOPENSOURCE_GITHUB_TOKEN instead of SHINEWORKS_GITHUB_TOKEN, matching this repo's original token
+- Fix Ruby code to align with RuboCop recommendations
 
 ## 1.6.0 - 2022-12-12
 ### Added
